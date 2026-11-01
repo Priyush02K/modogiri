@@ -127,7 +127,7 @@ const Footer = () => {
              <h4 className="text-[10px] uppercase tracking-[0.3em] font-bold text-black dark:text-white mb-2">
               Locations
             </h4>
-            <h3>(Our Skill-Exchange studio)</h3>
+            <h3>(Our Skill-Exchange Studio)</h3>
 
             <div className="mb-4">
 

@@ -21,6 +21,14 @@ import {
 
 
 import Profile from "../assets/Profile.webp";
+import AtomShapre01 from "../assets/AtomShapre01.jpg";
+import AtomShapre02 from "../assets/AtomShapre02.jpg";
+import AtomShapre03 from "../assets/AtomShapre03.jpg";
+import AtomShapre04 from "../assets/AtomShapre04.jpg";
+
+
+
+
 import Footer from "../components/Footer";
 
 
@@ -48,22 +56,22 @@ const WHAT_WE_OFFER = [
 
 const STUDIO_GALLERY = [
   { 
-    url: 'https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=2070', 
+    url: AtomShapre01,
     label: 'The Fabrication Workshop',
     span: 'md:col-span-2 md:row-span-2'
   },
   { 
-    url: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=2071', 
+    url: AtomShapre03,
     label: 'Soil & Lime Testing',
     span: 'md:col-span-1 md:row-span-1'
   },
   { 
-    url: 'https://images.squarespace-cdn.com/content/v1/65c25f904928ac21cf7d6d02/9c8b19fb-00ee-4a28-b0fb-34462dd5065e/Toward+Front+Door.jpg', 
+    url:  AtomShapre02,
     label: 'Drafting Studio',
     span: 'md:col-span-1 md:row-span-2'
   },
   { 
-    url: 'https://images.unsplash.com/photo-1556157382-97eda2d62296?q=80&w=1974', 
+    url:  AtomShapre04, 
     label: 'Principal Desk',
     span: 'md:col-span-1 md:row-span-1'
   }

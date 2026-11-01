@@ -33,7 +33,7 @@ const ContactPage = () => {
             initial={{ scale: 1.1 }}
             animate={{ scale: 1 }}
             transition={{ duration: 15, ease: "linear" }}
-            src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=2070&auto=format&fit=crop" 
+           // src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=2070&auto=format&fit=crop" 
             className="w-full h-full object-cover" 
             alt="Studio Contact Foundation"
           />

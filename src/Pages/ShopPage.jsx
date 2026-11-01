@@ -2,6 +2,7 @@ import React, { useState, useMemo } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import Gourmetchocolatebox  from "../assets/Gourmetchocolatebox.webp";
 import Rendered from "../assets/Rendered.webp";
+import ShopSectionCover  from "../assets/ShopSectionCover.jpg";
 
 import { 
   ArrowRight, 
@@ -121,7 +122,7 @@ const ShopPage = () => {
                   initial={{ scale: 1.1 }}
                   animate={{ scale: 1 }}
                   transition={{ duration: 15, ease: "linear" }}
-                  src="https://images.unsplash.com/photo-1532323544230-7191fd51bc1b?q=80&w=1974&auto=format&fit=crop" 
+                  src={ShopSectionCover}
                   className="w-full h-full object-cover" 
                   alt="Shop Collection Cover"
                 />

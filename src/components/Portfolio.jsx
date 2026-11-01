@@ -18,6 +18,11 @@ import Rendered from "../assets/Rendered.webp";
 import Mud from "../assets/Mud.webp";
 import Footer from "../components/Footer";
 
+import BoutiquecottageinaFarmstay01 from "../assets/portfolioimg/BoutiquecottageinaFarmstay01.jpg"
+import BoutiquecottageinaFarmstay02 from "../assets/portfolioimg/BoutiquecottageinaFarmstay02.jpg"
+import BoutiquecottageinaFarmstay03 from "../assets/portfolioimg/BoutiquecottageinaFarmstay03.jpg"
+import BoutiquecottageinaFarmstay04 from "../assets/portfolioimg/BoutiquecottageinaFarmstay04.jpg"
+
 
 import MudTub01 from "../assets/portfolioimg/TheMudTub01.jpg";
 import MudTub02 from "../assets/portfolioimg/TheMudTub02.jpg";
@@ -65,9 +70,27 @@ import CulturalInitiative03 from "../assets/portfolioimg/CulturalInitiative03.jp
 const PROJECTS = [
   {
     id: 'ARC-01',
+    title: 'Boutique Earthen Cottage in a Farmstay',
+    category: '01.ARCHITECTURE',
+    // location: 'Private Sanctuary',
+    image:BoutiquecottageinaFarmstay01 ,
+    desc: 'A 500 sqft boutique earthen cottage crafted using traditional Wattle and Daub techniques.',
+    details: 'Designed for the client’s grandparents, this 500 sqft cottage combines traditional Wattle and Daub construction with sustainable, site-sourced materials. Woven bamboo, mud, clay, and straw form the structure, while cob, river stones, and recycled materials shape the furniture and interiors. A sculpted bathtub with a lime and Araish finish and turquoise lime flooring add distinctive natural touches. The project celebrates simple living, traditional craftsmanship, and a close connection with nature.',
+    gallery: [
+        BoutiquecottageinaFarmstay01,
+        BoutiquecottageinaFarmstay02,
+        BoutiquecottageinaFarmstay03,
+        BoutiquecottageinaFarmstay04,
+    
+    ]
+  },
+
+
+  {
+    id: 'ARC-02',
     title: 'The Mud Tub',
     category: '01.ARCHITECTURE',
-    location: 'Private Sanctuary',
+    // location: 'Private Sanctuary',
     image:MudTub01 ,
     desc: 'Sculpted earthen bathtub balancing refined taste and organic expression.',
     details: 'Created for a modern couple exploring trust in earth building. Designed as a standout feature, the sculpted bathtub became a serene and elegant corner of the home.',
@@ -82,7 +105,7 @@ const PROJECTS = [
     id: 'ARC-03',
     title: 'Building with Earthbags',
     category: '01.ARCHITECTURE',
-    location: 'Remote Mountains',
+    // location: 'Remote Mountains',
     image: BuildingWithEarthbags01,
     desc: 'Strong, flexible structures using polypropylene bags filled with soil.',
     details: 'Ideal for remote regions, it eliminates heavy transport and concrete foundations. Resistant to fire, earthquakes, and floods while remaining environmentally friendly.',
@@ -97,7 +120,7 @@ const PROJECTS = [
     id: 'ARC-04',
     title: 'Public  Toilet',
     category: '01.ARCHITECTURE',
-    location: 'High-Altitude Trails',
+    // location: 'High-Altitude Trails',
     image: PublicBottleToilet01,
     desc: 'Building sustainable toilets from discarded bottles, with local communities at the heart of the process.',
     details: (
@@ -123,7 +146,7 @@ const PROJECTS = [
     id: 'ARC-05',
     title: 'The Courtyard House',
     category: '01.ARCHITECTURE',
-    location: 'Residential Suburb',
+    // location: 'Residential Suburb',
     image: TheCourtyardHouse01,
     desc: 'Breathable interiors centered around a glass-lit courtyard.',
     details: 'Incorporates traditional Pataal stone slate roofing to balance contemporary living with cultural heritage for a family of five.',
@@ -141,7 +164,7 @@ const PROJECTS = [
     id: 'ARC-06',
     title: 'Mediterranean Hotel',
     category: '01.ARCHITECTURE',
-    location: 'Pauri Garhwal',
+    // location: 'Pauri Garhwal',
     image: MediterraneanHotel01,
     desc: 'Coastal aesthetics adapted to Himalayan terrain.',
     details: 'Features whitewashed facades and terracotta roofing. Functions as a luxury escape and a community space for local gatherings.',
@@ -157,7 +180,7 @@ const PROJECTS = [
     id: 'ARC-07',
     title: 'Forest Hostel Unit',
     category: '01.ARCHITECTURE',
-    location: 'Assam Forest',
+    // location: 'Assam Forest',
     image: ForestHostelUnit01,
     desc: 'Biomimicry design inspired by the natural movement of water.',
     details: 'The roof is shaped like interconnected leaves that collect and direct rainwater into a storage tank for drinking and sanitation.',
@@ -174,7 +197,7 @@ const PROJECTS = [
     id: 'PROD-01',
     title: 'Gourmet Chocolate Box',
     category: '02.PRODUCTS',
-    location: 'Studio',
+    // location: 'Studio',
     image: Gourmetchocolatebox,
     desc: 'Halloween packaging reimagined through Art Nouveau curves.',
     details: 'This project proposes a limited edition packaging design that reimagines the commercial aesthetic of Halloween. Moving away from traditional cartoonish tropes, this design seeks to bring a sense of sophistication, organic flow, and "dark romance" to the seasonal shelf.',
@@ -189,7 +212,7 @@ const PROJECTS = [
     id: 'PROD-02',
     title: 'Poki the Robo',
     category: '02.PRODUCTS',
-    location: 'Studio',
+    // location: 'Studio',
     image: Rendered,
     desc: 'Interactive modular STEM companion for creative building.',
     details: 'Poki arrives as a friendly, relatable companion, but the real magic begins when you start creating. Its modular parts can be detached, recombined, and transformed into anything from vehicles and creatures to futuristic machines.',
@@ -205,7 +228,7 @@ const PROJECTS = [
     id: 'FEST-01',
     title: 'Cultural Preservation Initiative',
     category: '03.MUD & MUSIC FESTIVAL',
-    location: 'Uttarakhand',
+    // location: 'Uttarakhand',
     image: Mud,
     desc: 'A festival celebrating the traditional music, culture, and architecture of India.',
   details: (
