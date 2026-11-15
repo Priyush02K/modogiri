@@ -111,11 +111,11 @@ const Footer = () => {
 
               <p className="text-sm text-gray-500 dark:text-gray-400">
                Below Ilbert Manor<br />
-                Durggal Villa,
+               Duggal Villa,
               </p>
 
               <p className="text-sm text-gray-500 dark:text-gray-400">
-                Library Mussooorie,<br />
+                Library Mussoorie,<br />
                 Uttarakhand India.<br />
                 Pin 248179
               </p>

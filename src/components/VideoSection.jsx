@@ -16,19 +16,19 @@ import {
 const STUDIO_VIDEOS = [
   {
     id: '01',
-    title: ' Mud and Music Festival',
+    title: 'Building an earthen unit with the team.',
     src: 'https://youtube.com/shorts/iZ82pN3I_Ck?si=pARPhrf7vZTlW0Ei'
   },
 
   {
     id: '02',
-    title: 'Modern  Architecture',
+    title: 'Building with the local community.',
     src: 'https://youtube.com/shorts/N4KRhfEAdak?si=eBWYpFCJ0YFq8Igv'
   },  
   
   {
     id: '03',
-    title: 'Architecture',
+    title: 'Earthbag for Stage Backdrops',
     src: 'https://youtube.com/shorts/T4ZGWnbbmOI'
   }
 

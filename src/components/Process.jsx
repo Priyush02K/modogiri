@@ -10,28 +10,28 @@ const PROCESS_STEPS = [
   {
     id: '01',
     title: 'Site & Context Analysis',
-    desc: 'Every project begins by listening to the land. We study the topography, solar pathways, and local climate to ensure the architecture responds organically to its environment rather than dominating it.',
+    desc: 'Every project begins with listening to the land. We study the topography, solar pathways , and local climate to ensure the architecture responds organically to its environment rather than dominating it.',
     image: Phase1,
     icon: <Compass size={20} />
   },
   {
     id: '02',
     title: 'Conceptual Blueprinting',
-    desc: 'We translate environmental data into spatial poetry. Through rigorous 3D modeling and hand-drawn sketches, we refine the brutalist forms, light wells, and the functional flow of the space.',
+    desc: 'We translate environmental data into spatial poetry . Through rigorous 3-D modelling and hand-drawn sketches, we refine the brutalist forms, light wells and the functional flow of the space.',
     image: Phase2,
     icon: <PenTool size={20} />
   },
   {
     id: '03',
     title: 'Sustainable Sourcing',
-    desc: 'Our material lab procures local, zero-carbon elements. From compressed stabilized earth blocks (CSEB) to reclaimed timber and bamboo, we ensure every texture tells a story of ecological responsibility.',
+    desc: 'Our material lab procures local, zero-carbon element. From Earthbags to reclaimed timber and bamboo, we ensure every texture tells a story of ecological responsibility.',
     image: Phase3,
     icon: <Leaf size={20} />
   },
   {
     id: '04',
     title: 'Construction & Realization',
-    desc: 'Our master craftsmen and engineers bring the vision out of the dirt. We oversee every poured concrete wall and rammed earth pillar, ensuring the final structure matches the absolute precision of the blueprint.',
+    desc: 'Our master craftsmen and team of natural builders bring the vision out of the dirt. We oversee every earthen wall and lime finishes , ensuring the final structure is only a more refined form of the blueprint.',
     image: Phase4,
     icon: <Hammer size={20} />
   }
