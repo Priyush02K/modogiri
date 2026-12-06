@@ -1,6 +1,12 @@
 import React, { useRef, useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import { ChevronLeft, ChevronRight, ArrowUpRight } from 'lucide-react';
+import Partner01 from "../assets/Partner01.jpg";
+import Partner02 from "../assets/Partner02.jpg";
+import Partner03 from "../assets/Partner03.jpg";
+import Partner04 from "../assets/Partner04.jpg";
+
+
 
 /**
  * DATA CONFIGURATION
@@ -10,23 +16,23 @@ import { ChevronLeft, ChevronRight, ArrowUpRight } from 'lucide-react';
 const PARTNERS = [
   { 
     id: 1,
-    name: 'NIT Hamirpur', 
-    logo: 'https://images.unsplash.com/photo-1599305445671-ac291c95aaa9?w=400&h=400&fit=crop&q=80' 
+    name: 'PRAJURI RIVER ACRES', 
+    logo: Partner01
   },
   { 
     id: 2,
-    name: 'CEPT University', 
-    logo: 'https://images.unsplash.com/photo-1560179707-f14e90ef3623?w=400&h=400&fit=crop&q=80' 
+    name: 'NASA', 
+    logo: Partner02 
   },
   { 
     id: 3,
-    name: 'HFT Stuttgart', 
-    logo: 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=400&h=400&fit=crop&q=80' 
+    name: 'INTACH MUSSOORIE', 
+    logo: Partner03
   },
   { 
     id: 4,
-    name: 'IIM Ahmedabad', 
-    logo: 'https://images.unsplash.com/photo-1551434678-e076c223a692?w=400&h=400&fit=crop&q=80' 
+    name: 'HimSurabhi', 
+    logo: Partner04 
   },
 
   { 
@@ -38,7 +44,7 @@ const PARTNERS = [
   { 
     id: 6,
     name: 'ETH Zurich', 
-    logo: 'https://images.unsplash.com/photo-1497366216548-37526070297c?w=400&h=400&fit=crop&q=80' 
+    logo: 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=400&h=400&fit=crop&q=80' 
   }
 ];
 
@@ -93,8 +99,8 @@ const Partners = () => {
               </span>
             </div>
             <h2 className="text-4xl md:text-6xl font-serif leading-[1.1] text-black dark:text-white">
-              Trusted by leading <br/>
-              <span className="italic text-gray-400 dark:text-gray-500 font-light">institutions & global brands.</span>
+              Trusted by institutions and partners who share our belief that thoughtful, <br/>
+              <span className="italic text-gray-400 dark:text-gray-500 font-light"> dignified homes should be within everyone’s reach’</span>
             </h2>
           </div>
           

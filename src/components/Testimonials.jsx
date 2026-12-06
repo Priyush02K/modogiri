@@ -5,21 +5,21 @@ import { ArrowLeft, ArrowRight, Quote } from 'lucide-react';
 const TESTIMONIALS = [
   {
     id: 1,
-    quote: "Studio.Arc didn't just build us a house; they sculpted a sanctuary. The way the natural light interacts with the rammed earth walls throughout the day is nothing short of poetic.",
-    client: "Elena Rostova",
-    project: "The Obsidian Villa"
+    quote: "Stuti and the Madogiri team transformed our unfinished mud house into a beautiful home. Their expertise in natural building, practical problem-solving, transparent communication, and attention to detail made the entire journey smooth. They respected our vision, guided the construction with care, and completed the project beyond our expectations. We wholeheartedly recommend Madogiri to anyone planning an earth-built home!.",
+    client: "Prashant Bhatt",
+    project: "Mud House Construction"
   },
   {
     id: 2,
-    quote: "Working with Vikram and his team was a revelation. They possess a profound respect for the environment. Our headquarters feels less like a corporate office and more like a living, breathing ecosystem.",
-    client: "Marcus Chen",
-    project: "Aura Headquarters"
+    quote: "Working with Architect Stuti Panwar was a wonderful experience. She understood my requirements and designed a beautiful mud cottage considering the local climate, sunlight, and wind direction. Her knowledge of natural architecture and use of local materials is impressive.",
+    client: "Mud Cottage – Farmhouse",
+    project: "Mud Cottage – Farmhouse"
   },
   {
     id: 3,
-    quote: "The brutalist concrete forms initially felt intimidating, but the integration of warm timber and bamboo completely softened the space. It is a masterpiece of balance and restraint.",
-    client: "Sarah Jenkins",
-    project: "Desert Canvas Residence"
+    quote: "Architect Stuti Panwar played a key role in establishing HIMSURABHI Plant Science Living Museum at Duggal Villa, Mussoorie. Her thoughtful planning, understanding of hilly terrain, and efficient design of galleries and seminar hall made a significant contribution to the project.",
+    client: "HIMSURABHI Museum Client",
+    project: "Plant Science Living Museum – HIMSURABHI, Duggal Villa, Mussoorie"
   }
 ];
 

@@ -93,10 +93,10 @@ const Hospitality = () => {
               <p className="text-[10px] uppercase tracking-[0.5em] font-black text-white/80">Experience Design</p>
             </div>
             <h1 className="text-[12vw] md:text-[8rem] lg:text-[11rem] font-serif leading-[0.8] tracking-tighter mb-8 text-white">
-              Sacred <br/> <span className="italic text-stone-400 font-light">Leisure.</span>
+              CULTURAL  <br/> <span className="italic text-stone-400 font-light">IMMERSION.</span>
             </h1>
             <p className="text-xl md:text-3xl font-serif text-stone-300 italic max-w-2xl leading-tight">
-              "We don't build hotels. We create sanctuaries where the environment is the primary amenity."
+              " A gadhwali style house for slow and rural living aficionados."
             </p>
           </motion.div>
         </div>
