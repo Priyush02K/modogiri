@@ -17,6 +17,14 @@ import Rendered from "../assets/Rendered.webp";
 //culture 
 import Mud from "../assets/Mud.webp";
 
+import MudTub01 from '../assets/portfolioimg/TheMudTub01.jpg'
+import PublicBottleToilet01 from "../assets/portfolioimg/PublicBottleToilet01.jpg";
+
+
+import TheCourtyardHouse01 from "../assets/portfolioimg/TheCourtyardHouse01.jpg";
+
+import MediterraneanHotel01 from "../assets/portfolioimg/MediterraneanHotel01.png";
+
 
 
 
@@ -27,7 +35,7 @@ const PROJECTS_DATA = [
     title: 'The Mud Tub',
     category: 'Residential',
     location: 'Private Sanctuary',
-    image: 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?q=80&w=2070',
+    image: MudTub01,
     shortDesc: 'A sculpted earthen bathtub balancing refined taste and organic expression.',
     aspect: 'aspect-square'
   },
@@ -37,7 +45,7 @@ const PROJECTS_DATA = [
     title: 'Public Bottle Toilet',
     category: 'Sustainable Design',
     location: 'Remote Mountains',
-    image: 'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?q=80&w=2070',
+    image: PublicBottleToilet01,
     shortDesc: 'Reimagining waste plastic bottles as structural building bricks.',
     aspect: 'aspect-video'
   },
@@ -46,7 +54,7 @@ const PROJECTS_DATA = [
     title: 'The Courtyard House',
     category: 'Residential',
     location: 'Residential Suburb',
-    image: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=2071',
+    image: TheCourtyardHouse01,
     shortDesc: 'Breathable interiors centered around a glass-lit courtyard.',
     aspect: 'aspect-[16/10]'
   },
@@ -55,7 +63,7 @@ const PROJECTS_DATA = [
     title: 'Mediterranean Hotel',
     category: 'Commercial',
     location: 'Pauri Garhwal',
-    image: 'https://images.unsplash.com/photo-1510627489930-0c1b0bfb6785?q=80&w=2070',
+    image: MediterraneanHotel01,
     shortDesc: 'Coastal aesthetics adapted to Himalayan terrain.',
     aspect: 'aspect-[4/5]'
   },

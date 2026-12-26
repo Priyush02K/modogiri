@@ -64,7 +64,10 @@ import CulturalInitiative02 from "../assets/portfolioimg/CulturalInitiative02.jp
 import CulturalInitiative03 from "../assets/portfolioimg/CulturalInitiative03.jpg";
 
 
-
+import HimsurabhiMuseum1 from "../assets/portfolioimg/HimsurabhiMuseum1.jpg"
+import HimsurabhiMuseum2 from "../assets/portfolioimg/HimsurabhiMuseum2.jpg"
+import HimsurabhiMuseum3 from "../assets/portfolioimg/HimsurabhiMuseum3.jpg"
+import HimsurabhiMuseum4 from "../assets/portfolioimg/HimsurabhiMuseum4.jpg"
 
 
 const PROJECTS = [
@@ -166,7 +169,7 @@ const PROJECTS = [
     category: '01.ARCHITECTURE',
     // location: 'Pauri Garhwal',
     image: MediterraneanHotel01,
-    desc: 'Coastal aesthetics adapted to Himalayan terrain.',
+    desc: 'Mediterranean style hotel with Pahadi elements (conceptual) Paudi Garhwal.',
     details: 'Features whitewashed facades and terracotta roofing. Functions as a luxury escape and a community space for local gatherings.',
     gallery: [
       MediterraneanHotel01,
@@ -182,7 +185,7 @@ const PROJECTS = [
     category: '01.ARCHITECTURE',
     // location: 'Assam Forest',
     image: ForestHostelUnit01,
-    desc: 'Biomimicry design inspired by the natural movement of water.',
+    desc: 'Hostel Unit for the forest department (conceptual) Guwahati Assam.',
     details: 'The roof is shaped like interconnected leaves that collect and direct rainwater into a storage tank for drinking and sanitation.',
     gallery: [
       ForestHostelUnit01,
@@ -191,6 +194,24 @@ const PROJECTS = [
       ForestHostelUnit04
     ]
   },
+
+  {
+    id: 'ARC-08',
+    title: 'Himsurabhi Museum',
+    category: '01.ARCHITECTURE',
+    // location: 'Assam Forest',
+    image: HimsurabhiMuseum1,
+    desc: 'Museum of plants in the Himalayas.',
+    details: 'Promoting conservation and sustainable use of Himalayan medicinal and aromatic plants through education, research, and community engagement.',
+    gallery: [
+      HimsurabhiMuseum1,
+      HimsurabhiMuseum2,
+      HimsurabhiMuseum3,
+      HimsurabhiMuseum4
+    ]
+  },
+
+
 
 
   {
@@ -652,7 +673,7 @@ const Portfolio = () => {
         </section>
 
         {/* Studio Metrics Ticker */}
-        <section className="py-20 px-6 md:px-12 border-t border-stone-200 dark:border-stone-900">
+        {/* <section className="py-20 px-6 md:px-12 border-t border-stone-200 dark:border-stone-900">
           <div className="max-w-[1400px] mx-auto grid grid-cols-2 md:grid-cols-4 gap-12 lg:gap-16">
              {[
                { label: 'Built Footprint', value: '42k sqft' },
@@ -673,7 +694,7 @@ const Portfolio = () => {
                </motion.div>
              ))}
           </div>
-        </section>
+        </section> */}
 
         {/* Footer CTA */}
         <div className="text-center border-t border-stone-200 dark:border-stone-800 pt-28 pb-36 px-6">

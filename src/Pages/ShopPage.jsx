@@ -145,7 +145,7 @@ const ShopPage = () => {
                   </div>
                   <div className="lg:col-span-4 flex flex-col items-start lg:items-end lg:text-right">
                     <p className="text-xl md:text-2xl font-serif text-stone-300 italic max-w-xs mb-10">
-                      "Bespoke architectural pieces designed to age with the structures they inhabit."
+                      "Bespoke  sustainable pieces designed to be easy on the planet."
                     </p>
                     <div className="flex items-center gap-4 text-[10px] uppercase tracking-widest font-black text-white/60">
                        <ShoppingBag size={14} className="text-orange-600" /> Currently Shipping Globally
