@@ -732,4 +732,3 @@ const Portfolio = () => {
 };
 
 export default Portfolio;
-export const AboutPage = Portfolio;
