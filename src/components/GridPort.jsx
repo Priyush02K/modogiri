@@ -12,7 +12,7 @@ import Sensory  from "../assets/SensoryWorkshop.webp"
 // shop
 import Gourmetchocolatebox  from "../assets/Gourmetchocolatebox.webp";
 import Rendered from "../assets/Rendered.webp";
-
+//
 
 //culture 
 import Mud from "../assets/Mud.webp";
@@ -21,7 +21,7 @@ import MudTubH from '../assets/portfolioimg/MudTubH.jpg'
 import PublicBottleToilet01 from "../assets/portfolioimg/PublicBottleToilet01.jpg";
 
 
-import TheCourtyardHouse01 from "../assets/portfolioimg/TheCourtyardHouse01.jpg";
+import HimsurabhiMuseumH from "../assets/portfolioimg/HimsurabhiMuseumH.jpg";
 
 import MediterraneanHoteH from "../assets/portfolioimg/MediterraneanHoteH.jpg";
 
@@ -51,11 +51,11 @@ const PROJECTS_DATA = [
   },
   {
     id: 'ARC-05',
-    title: 'The Courtyard House',
-    category: 'Residential',
+    title: 'Himsurabhi Museum',
+    category: 'Commercial',
     location: 'Residential Suburb',
-    image: TheCourtyardHouse01,
-    shortDesc: 'Breathable interiors centered around a glass-lit courtyard.',
+    image: HimsurabhiMuseumH,
+    shortDesc: 'Museum of plants in the Himalayas.',
     aspect: 'aspect-[16/10]'
   },
   {
