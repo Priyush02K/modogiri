@@ -64,9 +64,9 @@ import CulturalInitiative02 from "../assets/portfolioimg/CulturalInitiative02.jp
 import CulturalInitiative03 from "../assets/portfolioimg/CulturalInitiative03.jpg";
 
 
-import HimsurabhiMuseum1 from "../assets/portfolioimg/HimsurabhiMuseum1.jpg"
+import HimsurabhiMuseum1 from "../assets/portfolioimg/HimsurabhiMuseum1.JPG"
 import HimsurabhiMuseum2 from "../assets/portfolioimg/HimsurabhiMuseum2.jpeg"
-import HimsurabhiMuseum3 from "../assets/portfolioimg/HimsurabhiMuseum3.jpg"
+import HimsurabhiMuseum3 from "../assets/portfolioimg/HimsurabhiMuseum3.JPG"
 import HimsurabhiMuseum4 from "../assets/portfolioimg/HimsurabhiMuseum4.jpg"
 
 
