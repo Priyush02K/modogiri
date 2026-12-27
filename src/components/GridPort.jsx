@@ -17,13 +17,13 @@ import Rendered from "../assets/Rendered.webp";
 //culture 
 import Mud from "../assets/Mud.webp";
 
-import MudTub01 from '../assets/portfolioimg/TheMudTub01.jpg'
+import MudTubH from '../assets/portfolioimg/MudTubH.jpg'
 import PublicBottleToilet01 from "../assets/portfolioimg/PublicBottleToilet01.jpg";
 
 
 import TheCourtyardHouse01 from "../assets/portfolioimg/TheCourtyardHouse01.jpg";
 
-import MediterraneanHotel01 from "../assets/portfolioimg/MediterraneanHotel01.png";
+import MediterraneanHoteH from "../assets/portfolioimg/MediterraneanHoteH.jpg";
 
 
 
@@ -35,7 +35,7 @@ const PROJECTS_DATA = [
     title: 'The Mud Tub',
     category: 'Residential',
     location: 'Private Sanctuary',
-    image: MudTub01,
+    image: MudTubH,
     shortDesc: 'A sculpted earthen bathtub balancing refined taste and organic expression.',
     aspect: 'aspect-square'
   },
@@ -63,7 +63,7 @@ const PROJECTS_DATA = [
     title: 'Mediterranean Hotel',
     category: 'Commercial',
     location: 'Pauri Garhwal',
-    image: MediterraneanHotel01,
+    image: MediterraneanHoteH,
     shortDesc: 'Coastal aesthetics adapted to Himalayan terrain.',
     aspect: 'aspect-[4/5]'
   },
