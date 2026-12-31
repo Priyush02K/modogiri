@@ -35,12 +35,17 @@ import {
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 
+
+import EarthbagDomeWorkshop from "../assets/EarthbagDomeWorkshop.jpg";
+
 import Plasters from "../assets/NaturalPlastersWorkshop.webp";
 import Sensory from "../assets/SensoryWorkshop.webp";
 import LearnDemo from "../assets/LearningBuildConnectingDomes.webp";
 import MovementSli from "../assets/MovementStillness.webp";
-import Skillstudio from "../assets/Skillstudio.jpg"
+import NaturalBuildingWorkshop from "../assets/NaturalBuildingWorkshop.jpg";
+import BuildinganEarthbagOpenAirWorkshop from "../assets/BuildinganEarthbagOpenAirWorkshop.jpg";
 
+import Skillstudio from "../assets/Skillstudio.jpg"
 // Secret studio passkey for creator & deletion authorization
 const STUDIO_SECRET_KEY = "STUDIO_ARC_2026";
 
@@ -141,7 +146,7 @@ const PREVIOUS_WORKSHOPS = [
     details:
       "Organized with NASA India in December 2025, this hands-on program brought together 30 students to collaboratively build a functional earthbag dome. Participants engaged in technical dome construction, site exploration and analysis, and nature-inspired design thinking. The workshop emphasized collaborative problem-solving and cross-disciplinary learning, encouraging students to actively shape the change they envision. Beyond construction, the experience fostered deep connections—with each other, the environment, and the architectural process itself.",
     image:
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?q=80&w=2070&auto=format&fit=crop",
+      EarthbagDomeWorkshop,
   },
   {
     id: "PWS-02",
@@ -182,7 +187,7 @@ const PREVIOUS_WORKSHOPS = [
     details:
       "Held in May 2024 at Vaishnavi School of Architecture, Hyderabad, this workshop guided students in building an OAT using earth, cob, and repurposed cement bags. Emphasizing process over perfection, participants learned sustainable construction techniques while gaining confidence in creating functional, human-centered spaces with simple materials.",
     image:
-      "https://cdn.prod.website-files.com/63763e28f5fadf06cd812964/64952cd8fede8ce97d01651f_Dissemination1.jpg",
+      BuildinganEarthbagOpenAirWorkshop,
   },
   {
     id: "PWS-06",
@@ -203,7 +208,7 @@ const PREVIOUS_WORKSHOPS = [
     details:
       "Conducted in November 2023 with NASA India, this workshop covered dry stone masonry, earthbag construction, cob plastering, and lime plastering. Participants gained practical experience in building and finishing techniques, exploring sustainable methods rooted in traditional practices.",
     image:
-      "https://images.squarespace-cdn.com/content/v1/59ed57a58c56a88ac98afc1e/9f30cc6f-b529-4cd8-a70f-5af7594394e6/IMG_1595.jpg",
+      NaturalBuildingWorkshop,
   },
 ];
 
